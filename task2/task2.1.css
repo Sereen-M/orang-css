@@ -1,0 +1,63 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(211, 222, 222);
+    font-size: 20px;
+    width: 80%;
+    padding: 20px;  
+}
+.logo{
+    font-weight: bold;
+    font-size: larger;
+    color: rgb(82, 80, 80);
+}
+.nav-links a{
+    color: gray;
+}
+.Signup {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 120px; 
+}
+.Signup > div, 
+.loginbutton {
+    width: 100%;
+    max-width: 360px; 
+}
+.info {
+    display: inline-block;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+.userinfo {
+    width: 400px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid gray; 
+    border-radius: 4px;
+    outline: none;
+    background-color: white;
+    box-sizing: border-box;
+}
+.loginbutton {
+    margin-top: 25px;
+    padding: 15px;
+    width: 400px; 
+    background-color:blue; 
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+

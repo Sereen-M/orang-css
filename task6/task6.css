@@ -1,0 +1,147 @@
+
+.imgGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; 
+  width: 50%;          
+  margin: 0 auto; 
+}
+
+.imgGrid img {
+   width: 100%;
+    height: 200px;
+    object-fit: fill;
+    margin: 0;
+}
+
+
+.flex2{
+    border: 5px solid black;
+    display: flex;
+    height: 500px;
+}
+.flex-1{
+flex: 1;
+display: flex;
+background-color: orange;
+align-items: center;       
+color: white; 
+justify-content: center; 
+font-size: 80px;
+}
+.flex-2{
+flex: 1;
+display: flex;
+background-color: blue;
+align-items: center;       
+color: white;  
+justify-content: center;
+font-size: 80px;
+}
+
+.parent1{
+    border: 5px solid orange;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    display: inline-flex;
+}
+.child1 {
+    padding: 100px;
+    font-size: 50px;
+    color: white;
+}
+.child_1{
+    background-color: palegreen;
+}
+.child_2{
+    background-color: blue;
+}
+.child_3{
+    background-color: purple;
+}
+.child_4{
+    background-color: darkblue;
+}
+.child_5{
+    background-color: yellow;
+}
+.child_6{
+    background-color: orange;
+}
+.child_7{
+    background-color: red;
+}
+.child_8{
+    background-color: gray;
+}
+.child_9{
+    background-color: green;
+}
+.child_10{
+    background-color: pink
+}
+
+.colorboxes{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+}
+.black{
+    background-color: black;
+    grid-column: span 2;
+    height: 60px;
+}
+.orange{
+    background-color: orange;
+    height: 200px;
+}
+.green{
+    background-color: green;
+    height: 200px;
+}
+.blue{
+background-color: blue;
+grid-column: span 2;
+height: 80px;
+}
+
+.parent{
+    border: 5px solid orange;
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    display: inline-flex;
+}
+.child {
+    padding: 30px;
+    font-size: 50px;
+    color: white;
+}
+.child-1{
+    background-color: green;
+}
+.child-2{
+    background-color: yellow;
+}
+.child-3{
+    background-color: purple;
+}
+.child-4{
+    background-color: gray;
+}
+.child-5{
+    background-color: blue;
+}
+.child-6{
+    background-color: orange;
+}
+.child-7{
+    background-color: pink;
+}
+.child-8{
+    background-color: red;
+}
+.child-9{
+    background-color: brown;
+}
